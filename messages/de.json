@@ -1,0 +1,113 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "about": "Über uns",
+    "insights": "Einblicke",
+    "events": "Veranstaltungen",
+    "workshops": "Workshops",
+    "courses": "Kurse",
+    "projects": "Projekte",
+    "resources": "Ressourcen",
+    "speakers": "Referenten",
+    "jobs": "Stellenangebote",
+    "membership": "Mitgliedschaft",
+    "contact": "Kontakt",
+    "login": "Anmelden",
+    "register": "Registrieren",
+    "dashboard": "Dashboard",
+    "logout": "Abmelden"
+  },
+  "home": {
+    "hero": {
+      "headline": "Wo Ingenieurwesen auf Innovation trifft — über Grenzen hinaus.",
+      "subheadline": "BauTEK e.V. verbindet deutsche und iranische Ingenieure, Architekten, Forscher und Technologen durch Bildung, Zusammenarbeit und gemeinsames Wissen.",
+      "ctaPrimary": "Mitglied werden",
+      "ctaSecondary": "Unsere Arbeit entdecken"
+    },
+    "mission": {
+      "title": "Unsere Mission",
+      "body": "Wir verbinden zwei Ingenieurkulturen — und fördern Wissenstransfer, interdisziplinäre Zusammenarbeit und nachhaltige Innovation zwischen Deutschland und Iran."
+    },
+    "stats": {
+      "members": "Mitglieder",
+      "events": "Veranstaltungen",
+      "projects": "Aktive Projekte",
+      "countries": "Länder"
+    },
+    "finalCta": {
+      "headline": "Bereit, dem Netzwerk beizutreten?",
+      "cta": "BauTEK e.V. beitreten"
+    }
+  },
+  "membership": {
+    "title": "Mitgliedschaft",
+    "free": "Kostenloses Mitglied",
+    "premium": "Premium-Mitglied",
+    "joinFree": "Kostenlos beitreten",
+    "joinPremium": "Premium beitreten"
+  },
+  "insights": {
+    "title": "Einblicke",
+    "readMore": "Mehr lesen",
+    "articles": "Artikel",
+    "blog": "Blog"
+  },
+  "events": {
+    "title": "Veranstaltungen",
+    "register": "Anmelden",
+    "upcoming": "Bevorstehend",
+    "past": "Vergangene Veranstaltungen"
+  },
+  "workshops": {
+    "title": "Workshops",
+    "enroll": "Jetzt einschreiben",
+    "seats": "Plätze verfügbar"
+  },
+  "courses": {
+    "title": "Kurse",
+    "enroll": "Einschreiben",
+    "lessons": "Lektionen",
+    "level": "Niveau"
+  },
+  "search": {
+    "placeholder": "Artikel, Veranstaltungen, Kurse suchen...",
+    "results": "Ergebnisse für",
+    "noResults": "Keine Ergebnisse gefunden."
+  },
+  "contact": {
+    "title": "Kontakt",
+    "name": "Vollständiger Name",
+    "email": "E-Mail-Adresse",
+    "subject": "Betreff",
+    "message": "Nachricht",
+    "submit": "Nachricht senden",
+    "response": "Wir antworten in der Regel innerhalb von 2 Werktagen."
+  },
+  "footer": {
+    "tagline": "Ingenieurwesen verbinden. Zukunft gestalten.",
+    "newsletter": "Newsletter abonnieren",
+    "subscribe": "Abonnieren",
+    "copyright": "© 2025 BauTEK e.V. Alle Rechte vorbehalten."
+  },
+  "auth": {
+    "login": "Anmelden",
+    "register": "Konto erstellen",
+    "email": "E-Mail",
+    "password": "Passwort",
+    "forgotPassword": "Passwort vergessen?",
+    "noAccount": "Noch kein Konto?",
+    "hasAccount": "Bereits ein Konto vorhanden?"
+  },
+  "dashboard": {
+    "welcome": "Willkommen zurück",
+    "myCourses": "Meine Kurse",
+    "myEvents": "Meine Veranstaltungen",
+    "membership": "Mitgliedschaft",
+    "profile": "Profil",
+    "savedContent": "Gespeicherte Inhalte"
+  },
+  "faq": { "title": "Häufig gestellte Fragen" },
+  "privacy": { "title": "Datenschutzerklärung" },
+  "terms": { "title": "Allgemeine Geschäftsbedingungen" },
+  "impressum": { "title": "Impressum" }
+}

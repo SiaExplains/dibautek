@@ -1,0 +1,113 @@
+{
+  "nav": {
+    "home": "خانه",
+    "about": "درباره ما",
+    "insights": "مقالات",
+    "events": "رویدادها",
+    "workshops": "کارگاه‌ها",
+    "courses": "دوره‌ها",
+    "projects": "پروژه‌ها",
+    "resources": "منابع",
+    "speakers": "سخنرانان",
+    "jobs": "فرصت‌های شغلی",
+    "membership": "عضویت",
+    "contact": "تماس با ما",
+    "login": "ورود",
+    "register": "ثبت‌نام",
+    "dashboard": "داشبورد",
+    "logout": "خروج"
+  },
+  "home": {
+    "hero": {
+      "headline": "جایی که مهندسی با نوآوری روبرو می‌شود — فراتر از مرزها.",
+      "subheadline": "BauTEK e.V. مهندسان، معماران، پژوهشگران و فناوران ایرانی و آلمانی را از طریق آموزش، همکاری و تخصص مشترک به هم متصل می‌کند.",
+      "ctaPrimary": "عضو شوید",
+      "ctaSecondary": "کارهای ما را ببینید"
+    },
+    "mission": {
+      "title": "مأموریت ما",
+      "body": "ما دو فرهنگ مهندسی را به هم پیوند می‌زنیم — انتقال دانش، همکاری میان‌رشته‌ای و نوآوری پایدار بین آلمان و ایران را تقویت می‌کنیم."
+    },
+    "stats": {
+      "members": "عضو",
+      "events": "رویداد برگزار شده",
+      "projects": "پروژه فعال",
+      "countries": "کشور"
+    },
+    "finalCta": {
+      "headline": "آماده پیوستن به شبکه هستید؟",
+      "cta": "به BauTEK e.V. بپیوندید"
+    }
+  },
+  "membership": {
+    "title": "عضویت",
+    "free": "عضو رایگان",
+    "premium": "عضو ویژه",
+    "joinFree": "عضویت رایگان",
+    "joinPremium": "عضویت ویژه"
+  },
+  "insights": {
+    "title": "مقالات",
+    "readMore": "بیشتر بخوانید",
+    "articles": "مقالات",
+    "blog": "وبلاگ"
+  },
+  "events": {
+    "title": "رویدادها",
+    "register": "ثبت‌نام",
+    "upcoming": "آینده",
+    "past": "رویدادهای گذشته"
+  },
+  "workshops": {
+    "title": "کارگاه‌ها",
+    "enroll": "ثبت‌نام کنید",
+    "seats": "صندلی باقی مانده"
+  },
+  "courses": {
+    "title": "دوره‌ها",
+    "enroll": "ثبت‌نام",
+    "lessons": "درس",
+    "level": "سطح"
+  },
+  "search": {
+    "placeholder": "جستجوی مقالات، رویدادها، دوره‌ها...",
+    "results": "نتیجه برای",
+    "noResults": "نتیجه‌ای یافت نشد."
+  },
+  "contact": {
+    "title": "تماس با ما",
+    "name": "نام کامل",
+    "email": "آدرس ایمیل",
+    "subject": "موضوع",
+    "message": "پیام",
+    "submit": "ارسال پیام",
+    "response": "ما تلاش می‌کنیم ظرف ۲ روز کاری پاسخ دهیم."
+  },
+  "footer": {
+    "tagline": "پیوند مهندسی. ساخت آینده.",
+    "newsletter": "عضویت در خبرنامه",
+    "subscribe": "عضو شوید",
+    "copyright": "© ۲۰۲۵ BauTEK e.V. تمام حقوق محفوظ است."
+  },
+  "auth": {
+    "login": "ورود",
+    "register": "ایجاد حساب",
+    "email": "ایمیل",
+    "password": "رمز عبور",
+    "forgotPassword": "رمز عبور را فراموش کرده‌اید؟",
+    "noAccount": "حساب کاربری ندارید؟",
+    "hasAccount": "قبلاً حساب دارید؟"
+  },
+  "dashboard": {
+    "welcome": "خوش برگشتید",
+    "myCourses": "دوره‌های من",
+    "myEvents": "رویدادهای من",
+    "membership": "عضویت",
+    "profile": "پروفایل",
+    "savedContent": "محتوای ذخیره شده"
+  },
+  "faq": { "title": "سؤالات متداول" },
+  "privacy": { "title": "سیاست حریم خصوصی" },
+  "terms": { "title": "شرایط و ضوابط" },
+  "impressum": { "title": "Impressum" }
+}
